@@ -1,0 +1,68 @@
+.head{
+    position: relative;
+    height: 100vh;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+}
+.circle{
+    position: absolute;
+    width: 750px;
+    height: 750px;
+    background-color: #447766;
+    border-radius: 50%;
+    right: -375px;
+    top: -75px;
+    z-index: 1;
+}
+.header{
+  
+    display: flex;
+    justify-content: space-between;
+    position: absolute;
+    z-index: 2;
+    width: 100%;
+    top: 20px;
+    padding: 0px 30px;
+    font-style: oblique;
+    align-items: center;
+}
+#signupbtn{
+    background-color: white;
+    color: #447766;
+    box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.25);
+}
+#loginbtn{
+    margin-left: 100px;
+    background-color: #447766;
+    box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.50);
+}
+.form-control{
+    box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.50);
+}
+.maincontent{
+    margin-left: 150px;
+}
+.p{
+    text-align: center;
+    margin-top: 140px;
+}
+.formforsignup{
+    align-items: center;
+    display: flex;
+    flex-direction: column;
+    background-color: #4354;
+}
+.name{
+    align-items: center;
+    margin-left: 1px;
+    padding: 10px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    border-bottom: 2px solid #447766;
+}
+#signupbtn1{
+        margin-left: 100px;
+    background-color: #447766;
+    box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.50);
+}
